@@ -8,4 +8,4 @@ First of all, we would like to introduce the group members:
   * Enrique Rodríguez Villafranca
   * Raúl Valentín Jorge
 
-All the information about the testing can be found in the **[Check it out!](https://github.com/raulvj/iso2-bank_A02/wiki/Testing)** page of the Wiki.
+All the information about the testing can be found in the **[Testing](https://github.com/raulvj/iso2-bank_A02/wiki/Testing)** page of the Wiki.
