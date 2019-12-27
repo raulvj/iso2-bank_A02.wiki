@@ -15,3 +15,6 @@ Also, you can find the documentation for these part in the following link:
 * [Google Drive: Testing reports](https://drive.google.com/drive/folders/1PeFX3Wbalae8p3EtwfawerqZkYcZwfiq?usp=sharing)
 * [Google Drive: Initial Maintenance reports](https://drive.google.com/drive/folders/1OU6WXNbsyS4biRRjpEkhVAyMUMl8vSfK?usp=sharing)
 * [Google Drive: Final Maintenance reports](https://drive.google.com/drive/folders/1UkyiwJuAkTbWbxcj1KqynjqmB3v8mX3-?usp=sharing)
+
+## Release
+After finishing all the little details we created the final release, you can see it here: [A02_Maintenance](https://github.com/raulvj/iso2-bank_A02/releases/tag/v.1.1)
