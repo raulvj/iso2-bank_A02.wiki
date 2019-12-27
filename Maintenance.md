@@ -25,6 +25,8 @@ Details of the different issues in which the team have been working and their re
 3. [Error 'Missing Javadoc comment'](https://github.com/raulvj/iso2-bank_A02/issues/13). (**_Enrique Rodríguez Villafranca_**)
 4. [PMD report](https://github.com/raulvj/iso2-bank_A02/issues/16). (**_Aaron Rodríguez-Barbero González & José Calzado Piedrabuena_**)
 
+> (In case you are wondering why the project coordinator has no issue assigned, the reason is because he was in charge of many other things so the work was equally distributed between members. While the developers were solving errors, the project coordinator was writing the Wiki, uploading documents, creating the issues for the developers alongside reviewing the pull request, create the Maintenance plan)
+
 Once all the issues are closed, we can now pull request all branches to the Maintenance to regenerate all reports and compare results with the ones we obtained at the beginning of the maintenance.
 
 # Comparison: Initial state vs Final state.
