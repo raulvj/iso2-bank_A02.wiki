@@ -11,10 +11,10 @@ _(For further information please refer to the document at the end of this sectio
 Once the meeting was done, we created the different branches for the testing task, one general, **testing**, where the project will be uploaded with all the implemented tests of every developer, and **one per each member** where they must work on their own parts (accordingly to the assignment made) using Eclipse as in the previous project.
 
 ### ... and all for one.
-When everyone had finished their individual tasks, the branches were merged into the general [testing](https://github.com/raulvj/iso2-bank_A02/tree/testing)branch.
+When everyone had finished their individual tasks, the branches were merged into the general [testing](https://github.com/raulvj/iso2-bank_A02/tree/testing) branch.
 
 # Documents.
 Here you can find our [Testing Documentation](https://drive.google.com/file/d/1YDxr3okIRiFfll68vYsIy6AWmdz7yHpN/view?usp=sharing).
 
-The generated reports can be found in the next links: [Surefire](https://drive.google.com/file/d/1Dr4YnJx9ZzhgXN3qvPlNizDFlM9AeECY/view?usp=sharing)
+The generated reports can be found in the next links: [Surefire](https://drive.google.com/file/d/1Dr4YnJx9ZzhgXN3qvPlNizDFlM9AeECY/view?usp=sharing) | 
 [JaCoCo](https://drive.google.com/file/d/1L3TZC3oqf7Da8V7XdLlckIGOdHwIVUTa/view?usp=sharing)
